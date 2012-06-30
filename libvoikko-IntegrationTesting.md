@@ -7,7 +7,7 @@ backend would some day be replaced with something else. We wanted to be able to
 use our test suite with the new backend without any modifications.
 
 All of the compulsory pre-commit tests that every developer of libvoikko and Suomi-malaga
-are required to run are driven by Python script [source:/trunk/tools/bin/voikkotest voikkotest].
+are required to run are driven by Python script <a href="https://github.com/voikko/corevoikko/blob/master/tools/bin/voikkotest">voikkotest</a>.
 The script should be run whenever any change is made that may affect the functionality
 of libvoikko/malaga/Suomi-malaga combination.
 
@@ -21,30 +21,29 @@ tools if you try this on OS X or Windows.
     * C++ compiler (GCC and MSVC should both work)
       * With GCC you will also need autoconf, automake and pkg-config
     * Python
-    * [http://home.arcor.de/bjoern-beutel/malaga/ Malaga] development tools (libraries and headers are not needed)
+    * <a href="http://home.arcor.de/bjoern-beutel/malaga/">Malaga</a> development tools (libraries and headers are not needed)
     * GNU Make
-    * Subversion (the official command line client and TortoiseSVN should both work)
- 1. Do a SVN checkout of the trunk of project sources. If you want to minimize the need for
-    additional configuration the recommended location for the checkout is {{{$HOME/svn/voikko/trunk}}} .
-    Later we refer to this directory as {{{$SVN}}}.
- 1. Compile libvoikko with desired backends. Malaga backend is always enabled and should be
-    tested since that is the only production quality backend at the moment.
- 1. If you used the autotools build system you should run {{{make check}}} to see if the internal
+    * Git (the official command line client and TODO some Windows client should both work)
+ 1. Do a Git clone of the core project sources. If you want to minimize the need for
+    additional configuration the recommended location for the checkout is **$HOME/git/corevoikko**.
+    Later we refer to this directory as **$CORE**.
+ 1. Compile libvoikko with desired backends. Currently tests exist for Malaga and VFST backends.
+ 1. If you used the autotools build system you should run **make check** to see if the internal
     test suite passes. For now this does not include many tests, most would need some external data such
     as Malaga morphologies to work. This is being worked on by improving the test automation.
  1. Install libvoikko. In these instructions we assume that it is installed in a location
     such that the system library loader finds the shared libraries and executable binaries are
     in $PATH.
     Other private locations are possible but you will need to do some additional configuration.
- 1. (Only needed for slow mode testing) Configure libvoikko to look for the default morphology from {{{$SVN/suomimalaga/voikko}}}.
+ 1. (Only needed for slow mode testing) Configure libvoikko to look for the default morphology from **$CORE/suomimalaga/voikko**.
     On Linux and OS X you can do this by issuing the following commands on the command prompt:
-    {{{
+    ``
     mkdir -p ~/.voikko/2
-    ln -s $SVN/suomimalaga/voikko ~/.voikko/2/mor-standard
-    }}}
+    ln -s $CORE/suomimalaga/voikko ~/.voikko/2/mor-standard
+    ``
     On Windows you can use system registry to set the dictionary path and install Suomi-malaga
-    binary morphology under that directory in subdirectory {{{2/mor-standard}}}. See the READMEs from
-    {{{$SVN/libvoikko}}} and {{{$SVN/suomimalaga}}} for more information.
+    binary morphology under that directory in subdirectory **2/mor-standard**. See the READMEs from
+    **$CORE/libvoikko** and **$CORE/suomimalaga** for more information.
  1. Add {{{$SVN/tools/bin}}} to your $PATH, at least in the shell you use for development.
  1. Add {{{$SVN/tools/pylib}}} and {{{$SVN/libvoikko/python}}} to your $PYTHONPATH, at least
     in the shell you use for development.
