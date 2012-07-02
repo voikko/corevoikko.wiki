@@ -94,31 +94,31 @@ install -m 644 /home/harri/tmp/voikkotest/build/fi-x-malstd/voikko-fi_FI.pro /ho
 All 4 compatibility tests were successful.
 }}}
 
-'''If you are not able to get fully successful results from voikkotest in this mode and cannot
-solve the problem yourself, ask help from our mailing list.''' Failing test suite is a sign of
+_If you are not able to get fully successful results from voikkotest in this mode and cannot
+solve the problem yourself, ask help from our mailing list._ Failing test suite is a sign of
 a problem that needs to be fixed immediately and developers should never make commits that
 leave the test suite in such state.
 
 Quick mode tests can be written for different backends and different languages. For examples
-see files under {{{$SVN/tests}}}.
+see files under **$CORE/tests**.
 
 #### voikkotest in slow mode
 
 Slow mode is currently only available for testing Malaga/Finnish. There are three commands involved in operating voikkotest in slow mode:
 
- * {{{voikkotest --base}}} will generate and store the baseline list of known good words
-   from the full list in {{{wordlist.txt.gz}}}. You should run this after you have managed
+ * **voikkotest --base** will generate and store the baseline list of known good words
+   from the full list in **wordlist.txt.gz**. You should run this after you have managed
    to get the tests pass in fast mode and have not yet made any changes to source code.
- * {{{voikkotest --current}}} will do a full rebuild of Suomi-malaga binaries, run the
+ * **voikkotest --current** will do a full rebuild of Suomi-malaga binaries, run the
    basic test suite, use the current code to generate a new list of good words from
-   {{{wordlist.txt.gz}}} and finally tell whether the list of good words has changed after
-   the last time when {{{voikkotest --base}}} was run. You should run this after you have
+   **wordlist.txt.gz** and finally tell whether the list of good words has changed after
+   the last time when **voikkotest --base** was run. You should run this after you have
    made your changes to source and are ready to commit them.
- * If {{{voikkotest --current}}} reported changes compared to baseline, you can use
-   {{{voikkotest --compare}}} to view the differences and determine if they were expected.
+ * If **voikkotest --current** reported changes compared to baseline, you can use
+   **voikkotest --compare** to view the differences and determine if they were expected.
    If not, you have introduced a bug. Add a test case for it to the test suite, fix it
    in the code and try again. Once there are no undesired changes in the output, you can
-   do the actual commit. After that you should run {{{voikkotest --base}}} to reset
+   do the actual commit. After that you should run **voikkotest --base** to reset
    the baseline.
 
 In slow mode voikkotest will also report some timing data that can be used to detect
