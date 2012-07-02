@@ -70,29 +70,36 @@ in quick mode simply type **voikkotest** in the terminal and press Enter. It doe
 matter which directory you are in. Try this as the first when you have set up your test environment,
 it is the easiest way of making sure that everything works as it should. The output from successful
 test run looks like this:
-{{{
-Starting test suite under /home/harri/svn/voikko/trunk/tests/voikkotest/fi-x-malmor
+``
+Starting test suite under /home/harri/git/corevoikko/tests/voikkotest/fi-x-malmor
 "voikko-fi_FI.pro" is up to date.
 "voikko-fi_FI.pro" is up to date.
 install -m 755 -d /home/harri/tmp/voikkotest/inst/2/mor-malmor
 install -m 644 /home/harri/tmp/voikkotest/build/fi-x-malmor/voikko-fi_FI.pro /home/harri/tmp/voikkotest/build/fi-x-malmor/voikko-fi_FI.lex_? /home/harri/tmp/voikkotest/build/fi-x-malmor/voikko-fi_FI.mor_? /home/harri/tmp/voikkotest/build/fi-x-malmor/voikko-fi_FI.sym_? /home/harri/tmp/voikkotest/inst/2/mor-malmor
  Build complete, starting tests
- All 18 morphological tests were successful.
-Starting test suite under /home/harri/svn/voikko/trunk/tests/voikkotest/fi-x-malstd
+ All 33 morphological tests were successful.
+Starting test suite under /home/harri/git/corevoikko/tests/voikkotest/fi-x-vfst
+make: Kohteelle "vvfst" ei tarvitse tehdä mitään.
+install -m 755 -d /home/harri/tmp/voikkotest/inst/2/mor-vfstd
+install -m 644 /home/harri/tmp/voikkotest/build/fi-x-vfstd/voikko-fi_FI.pro /home/harri/tmp/voikkotest/build/fi-x-vfstd/mor.vfst /home/harri/tmp/voikkotest/inst/2/mor-vfstd
+ Build complete, starting tests
+ All 24 spelling tests were successful.
+ All 5 morphological tests were successful.
+Starting test suite under /home/harri/git/corevoikko/tests/voikkotest/fi-x-malstd
 "voikko-fi_FI.pro" is up to date.
 "voikko-fi_FI.pro" is up to date.
 install -m 755 -d /home/harri/tmp/voikkotest/inst/2/mor-malstd
 install -m 644 /home/harri/tmp/voikkotest/build/fi-x-malstd/voikko-fi_FI.pro /home/harri/tmp/voikkotest/build/fi-x-malstd/voikko-fi_FI.lex_? /home/harri/tmp/voikkotest/build/fi-x-malstd/voikko-fi_FI.mor_? /home/harri/tmp/voikkotest/build/fi-x-malstd/voikko-fi_FI.sym_? /home/harri/tmp/voikkotest/inst/2/mor-malstd
  Build complete, starting tests
- All 798 spelling tests were successful.
- All 40 suggestion tests were successful.
- All 125 morphological tests were successful.
+ All 863 spelling tests were successful.
+ All 50 suggestion tests were successful.
+ All 127 morphological tests were successful.
  All 72 hyphenation tests were successful.
- All 134 grammar tests were successful.
- All 27 tokenizer tests were successful.
- All 17 sentence splitting tests were successful.
+ All 164 grammar tests were successful.
+ All 31 tokenizer tests were successful.
+ All 18 sentence splitting tests were successful.
 All 4 compatibility tests were successful.
-}}}
+``
 
 _If you are not able to get fully successful results from voikkotest in this mode and cannot
 solve the problem yourself, ask help from our mailing list._ Failing test suite is a sign of
