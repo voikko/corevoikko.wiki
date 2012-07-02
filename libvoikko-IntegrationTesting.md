@@ -44,16 +44,16 @@ tools if you try this on OS X or Windows.
     On Windows you can use system registry to set the dictionary path and install Suomi-malaga
     binary morphology under that directory in subdirectory **2/mor-standard**. See the READMEs from
     **$CORE/libvoikko** and **$CORE/suomimalaga** for more information.
- 1. Add {{{$SVN/tools/bin}}} to your $PATH, at least in the shell you use for development.
- 1. Add {{{$SVN/tools/pylib}}} and {{{$SVN/libvoikko/python}}} to your $PYTHONPATH, at least
+ 1. Add **$CORE/tools/bin** to your $PATH, at least in the shell you use for development.
+ 1. Add **$CORE/tools/pylib** and **$CORE/libvoikko/python** to your $PYTHONPATH, at least
     in the shell you use for development.
- 1. Create directory {{{$HOME/tmp/voikkotest}}} which will be used for storing the temporary
+ 1. Create directory **$HOME/tmp/voikkotest** which will be used for storing the temporary
     (and some not so temporary) files required by the test suite. You can choose different
     location for this directory but that requires a change in configuration.
  1. (Only needed for slow mode testing) Compile a list of Finnish words (preferably at least 200 000 unique entries) as a gzipped
-    text file to {{{$HOME/tmp/voikkotest/wordlist.txt.gz}}} . The list does not need to
+    text file to **$HOME/tmp/voikkotest/wordlist.txt.gz** . The list does not need to
     consist of valid words, it should contain spelling errors and other garbage too.
-    See [source:/trunk/tools/bin/wp-wordlist] for a Python script and instructions on how
+    See **$CORE/tools/bin/wp-wordlist** for a Python script and instructions on how
     to create such list from a Wikipedia dump. You don't need to use this method, you can build
     the list from other sources too.
 
@@ -66,7 +66,7 @@ suite and "slow" mode for pre-commit testing.
 
 In quick mode voikkotest will compile morphologies if needed and then run the basic test suite.
 If the binaries are up to date this will only take a few seconds. To run voikkotest
-in quick mode simply type {{{voikkotest}}} in the terminal and press Enter. It does not even
+in quick mode simply type **voikkotest** in the terminal and press Enter. It does not even
 matter which directory you are in. Try this as the first when you have set up your test environment,
 it is the easiest way of making sure that everything works as it should. The output from successful
 test run looks like this:
