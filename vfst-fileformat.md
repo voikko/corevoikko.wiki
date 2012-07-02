@@ -5,14 +5,14 @@
 The file format has two variants, little endian and big endian.
 
  * The little endian file starts with the following 8 byte sequence (magic number):
-{{{
+``
 6E 3A 01 00  FA 51 03 00
-}}}
+``
 
  * Big endian file starts with
-{{{
+``
 00 01 3A 6E  00 03 51 FA
-}}}
+``
 
  * After the magic number there are 8 bytes of zero padding. These are reserved for identifying the features of future format extensions and must be zeros in this version.
 
@@ -24,7 +24,7 @@ The file format has two variants, little endian and big endian.
  * After last symbol file is padded with zeros up to a complete 8 byte boundary.
 
 Symbols are sorted so that epsilon symbol (0) is followed by flag diacritics, then normal characters (single Unicode codepoints) and finally multichar
-tags. String representation of flag diacritics must be in format '''@...@''' and multichar tags must be in format '''[...]'''. Tags are not allowed
+tags. String representation of flag diacritics must be in format **@...@** and multichar tags must be in format **[...]**. Tags are not allowed
 in the input alphabet and no other types of multichar symbols are allowed at all (some exceptions will be made for representing special characters
 such as spaces).
 
@@ -44,7 +44,7 @@ VFST format has no explicit representation for states. The transducer is built f
 
 The first cell in transition list is a Transition cell. It is the "state head" of the initial state in the transducer. In the normal case state head
 is not much different from other Transition cells. symIn and symOut contain the codes for input and output symbol for a transition leaving the state.
-targetState points to the "state head" of transition target state (the actual address of transition target is calculated as '''"state head of initial state" + targetState * 8''').
+targetState points to the "state head" of transition target state (the actual address of transition target is calculated as **"state head of initial state" + targetState * 8**).
 
 In case there are more than one transition leaving from a state, moreTransitions contains the number (1-254) of such additional transitions. If there
 are more than 254 additional transitions needed (this is rare in practice) moreTransitions is set to 0xFF and the state head is immediately followed by an
