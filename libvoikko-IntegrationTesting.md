@@ -138,13 +138,13 @@ settings or use non-default paths for certain directories. We use a shared confi
 mechanism for test and development tools that is used also in voikkotest. Here
 is how it should be activated:
 
- 1. Take the sample configuration file from [source:/trunk/tools/doc/voikko_dev_prefs.py] and
+ 1. Take the sample configuration file from **$CORE/tools/doc/voikko_dev_prefs.py** and
     place it somewhere within your $PYTHONPATH. You may want to add an extra directory for this
     or use some of the directories that are already there.
  1. Uncomment the settings you want to change and set the value appropriately. The sample file
     has comments explaining what the settings do.
 
-On Windows it is necessary to set {{{encoding='UTF-8'}}}.
+On Windows it is necessary to set **encoding='UTF-8'**.
 
 ### Adding new tests to the basic test suite
 
@@ -169,10 +169,10 @@ do not need to be tested.
 
 You need two thing to be able to run the compatibility tests:
 
- * Dictionaries that you want to test. These should be placed under {{{$HOME/tmp/voikkotest/compatibility/}}}
-   within subdirectories that start with {{{mor-}}}. For example testing Finnish with Suomi-malaga versions
+ * Dictionaries that you want to test. These should be placed under **$HOME/tmp/voikkotest/compatibility/**
+   within subdirectories that start with **mor-**. For example testing Finnish with Suomi-malaga versions
    1.5 and 1.6 would require these files
-   {{{
+   ``
    $HOME/tmp/voikkotest/compatibility/mor-sm1.4/2/mor-standard/voikko-fi_FI.pro
    $HOME/tmp/voikkotest/compatibility/mor-sm1.4/2/mor-standard/voikko-fi_FI.sym_l
    $HOME/tmp/voikkotest/compatibility/mor-sm1.4/2/mor-standard/voikko-fi_FI.mor_l
@@ -181,18 +181,18 @@ You need two thing to be able to run the compatibility tests:
    $HOME/tmp/voikkotest/compatibility/mor-sm1.5/2/mor-standard/voikko-fi_FI.sym_l
    $HOME/tmp/voikkotest/compatibility/mor-sm1.5/2/mor-standard/voikko-fi_FI.mor_l
    $HOME/tmp/voikkotest/compatibility/mor-sm1.5/2/mor-standard/voikko-fi_FI.lex_l
-   }}}
+   ``
    Additionally each dictionary variant name should be modified to contain the string that follows
-   {{{mor-}}} in the directory name. For example {{{mor-sm1.5/2/mor-standard/voikko-fi_FI.pro}}} should
+   **mor-** in the directory name. For example **mor-sm1.5/2/mor-standard/voikko-fi_FI.pro** should
    contain line like this:
-   {{{
+   ``
    info: Language-Variant: standardsm1.5
-   }}}
- * Assertions file {{{$HOME/tmp/voikkotest/compatibility/assertions.txt}}} which should contain
+   ``
+ * Assertions file **$HOME/tmp/voikkotest/compatibility/assertions.txt** which should contain
    Python expressions that evaluate to True when any of the dictionaries is used. In the expressions
-   {{{v}}} represents the Voikko object. Only basic stuff that works with all dictionary versions
+   **v** represents the Voikko object. Only basic stuff that works with all dictionary versions
    should be tested here. For Finnish the assertions file could look like this:
-   {{{
+   ``
    v.spell(u"kissa")
    not v.spell(u"kisssa")
-   }}}
+   ``
