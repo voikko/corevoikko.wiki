@@ -1,4 +1,4 @@
-# Building for Windows
+How to build core components on Windows
 
 ## Libvoikko
 
@@ -35,30 +35,37 @@ If you have a recent Linux distribution installed this could be by far the easie
 
  * ``apt-get install mingw-w64``
  * Run ``./configure --host=i686-w64-mingw32`` (with options), ``make`` and ``make install``.
-   * This will build for 32 bit Windows. To build for 64 bit Windows use {{{--host=x86_64-w64-mingw32}}}
- * Ship the resulting binaries with the compiler and standard libraries ({{{libstdc++-6.dll}}} and {{{libgcc_s_sjlj-1.dll}}})
-   * These can be stripped to save a lot of space: {{{i686-w64-mingw32-strip --strip-unneeded *.dll *.exe}}} or {{{x86_64-w64-mingw32-strip --strip-unneeded *.exe *.dll}}}
+   * This will build for 32 bit Windows. To build for 64 bit Windows use ``--host=x86_64-w64-mingw32``
+ * Ship the resulting binaries with the compiler and standard libraries (**libstdc++-6.dll** and **libgcc_s_sjlj-1.dll**)
+   * These can be stripped to save a lot of space: ``i686-w64-mingw32-strip --strip-unneeded *.dll *.exe`` or ``x86_64-w64-mingw32-strip --strip-unneeded *.exe *.dll``
 
-=== Statically linked libvoikko-1.dll with GCC ===
+### Statically linked libvoikko-1.dll with GCC
 
 As noted above these instructions will generate dll libraries that require specific compiler and C++ support libraries to run correctly.
 To produce a completely self contained dll that does not depend on anything outside operating system core libraries you can use a slightly modified build procedure with GCC.
 This has been tested with cross compiler but would presumably work with MinGW on Windows.
 
- * Set the following CXXFLAGS and LDFLAGS for configure:[[BR]]
-   {{{LDFLAGS='-static-libstdc++ -static-libgcc' CXXFLAGS='-static-libstdc++ -static-libgcc'}}} ./configure ...
- * Build as usual. Once the build has finished, find the command that was used to link libvoikko-1.dll from command history. The command should start with[[BR]]
-   {{{i686-w64-mingw32-g++ -shared -nostdlib}}}
- * Copy that particular command into a text editor. Modify the beginning of the command so that[[BR]]
-   {{{-shared}}}[[BR]]
-   is replaced with[[BR]]
-   {{{-shared -static -static-libgcc -static-libstdc++}}}
- * Enter subdirectory {{{src}}} and paste the modified command back to terminal. Now the linking will be re-done to produce a self contained dll which can be
-   found from {{{.libs/libvoikko-1.dll}}}
+ * Set the following CXXFLAGS and LDFLAGS for configure:
+
+    LDFLAGS='-static-libstdc++ -static-libgcc' CXXFLAGS='-static-libstdc++ -static-libgcc'}}} ./configure  ...
+
+ * Build as usual. Once the build has finished, find the command that was used to link libvoikko-1.dll from command history. The command should start with
+
+    i686-w64-mingw32-g++ -shared -nostdlib
+
+ * Copy that particular command into a text editor. Modify the beginning of the command so that
+
+    -shared
+
+   is replaced with
+
+    -shared -static -static-libgcc -static-libstdc++
+
+ * Enter subdirectory **src** and paste the modified command back to terminal. Now the linking will be re-done to produce a self contained dll which can be found from **.libs/libvoikko-1.dll**
 
 
-== Suomi-malaga ==
+## Suomi-malaga
 
-Install Python, Malaga, GNU Make, sed and cat. Once those are in the PATH you should be able to build Suomi-malaga by running {{{make}}}.
+Install Python, Malaga, GNU Make, sed and cat. Once those are in the PATH you should be able to build Suomi-malaga by running **make**.
 
 Finding, building and installing the required tools can take some time. If you have access to a Linux system consider building Suomi-malaga there. Binaries built on any little endian Linux system (any x86, either 32 or 64 bit, will do) are exactly same as those build on Windows and build dependencies are far easier to install on Linux.
