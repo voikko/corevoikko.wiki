@@ -14,11 +14,11 @@ Libvoikko comes with a Python module that supports all the functionality of the 
 
 ### Java
 
-Libvoikko can be accessed from Java. The interface is object oriented and very similar to our Python interface. For more information and API documentation see [wiki:java/install].
+Libvoikko can be accessed from Java. The interface is object oriented and very similar to our Python interface. For more information and API documentation see [java/install](java-install).
 
 ### C# and other .NET languages
 
-Libvoikko (currently only SVN trunk) contains an object oriented wrapper interface written in C# that can be compiled into a .NET assembly. It is (again) very similar to Python and Java interfaces mentioned above. For more information see [wiki:cs/install].
+Libvoikko (currently only SVN trunk) contains an object oriented wrapper interface written in C# that can be compiled into a .NET assembly. It is (again) very similar to Python and Java interfaces mentioned above. For more information see [cs/install](cs-install).
 
 ### Common Lisp
 
