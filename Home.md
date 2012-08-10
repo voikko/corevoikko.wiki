@@ -26,4 +26,6 @@ Bugs and feature requests should be reported as issues in GitHub. All linguistic
 
 <tr><td> <a class="ext-link" href="http://lucene.apache.org/solr/"><span class="icon">Apache Solr search platform</span></a> </td><td> as plugin </td><td> in testing </td><td> The National Library of Finland </td><td> <a class="ext-link" href="https://github.com/KDK-Alli/SolrPlugins/wiki/Voikko-plugin"><span class="icon">Instructions</span></a> </td><td> <a class="ext-link" href="https://github.com/KDK-Alli/SolrPlugins"><span class="icon">GIT</span></a> <a class="ext-link" href="https://github.com/KDK-Alli/NDL-VuFind/blob/master/solr/biblio/conf/schema.xml"><span class="icon">config</span></a> 
 
+<tr><td>applications for Android</td><td>spell service implementation</td><td>in testing</td><td>Harri Pitkänen</td><td><a href="https://github.com/voikko/droidvoikko/wiki">https://github.com/voikko/droidvoikko/wiki</a> </td><td><a href="https://github.com/voikko/droidvoikko">GIT</a></td></tr>
+
 </td></tr></table>
