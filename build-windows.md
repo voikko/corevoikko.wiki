@@ -1,4 +1,8 @@
-How to build core components on Windows
+How to build core components on Windows.
+
+## Prebuilt binaries for Windows
+
+Note that you can get Libvoikko also as a prebuilt binary from here: http://www.puimula.org/htp/testing/voikko-sdk/win-crossbuild/
 
 ## Libvoikko
 
