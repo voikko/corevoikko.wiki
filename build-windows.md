@@ -12,13 +12,11 @@ GCC or Clang compiler is recommended for building Libvoikko. Using MSVC is also 
 
 The autotools build system does support Windows. It has some advantages compared to building with MSVC: more configuration options are available, no manual steps are required to generate source files and since it is used on Linux it is more likely to be up to date during the development cycle. Libraries generated with GCC have had compatibility problems with MSVC applications like LibreOffice but these should now be gone with the new API introduced in libvoikko 3.0.
 
-Compiling with GCC on Windows was not tested in the last few releases on libvoikko. Thus it will only work out of the box in SVN trunk after release of libvoikko 3.1.
-
  * Install MinGW tools (C compiler, C++ compiler and developer tools)
  * Install Python
  * Start MinGW shell
  * Make sure **python.exe** is in your PATH
- * If you are working on a SVN checkout run ``autoreconf --force --install`` to generate configure script.
+ * If you are working on a Git clone run ``autoreconf --force --install`` to generate configure script.
  * Run ``./configure`` (with options), ``make`` and ``make install`` to build libvoikko, just as you would do on Linux or OS X.
 
 If you redistribute the binaries you need to ship **libstdc++6.dll** and **libgcc_s_dw2-1.dll** (exact names depend on the version of GCC) along with the library.
@@ -41,7 +39,7 @@ This has been tested with cross compiler but would presumably work with MinGW on
 
  * Set the following CXXFLAGS and LDFLAGS for configure:
 
-    LDFLAGS='-static-libstdc++ -static-libgcc' CXXFLAGS='-static-libstdc++ -static-libgcc'}}} ./configure  ...
+    LDFLAGS='-static-libstdc++ -static-libgcc' CXXFLAGS='-static-libstdc++ -static-libgcc' ./configure  ...
 
  * Build as usual. Once the build has finished, find the command that was used to link libvoikko-1.dll from command history. The command should start with
 
