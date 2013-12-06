@@ -12,7 +12,7 @@ Bugs and feature requests should be reported as issues in GitHub. All linguistic
 <tr><td> <strong>Application</strong> </td><td> <strong>Integration with Voikko</strong> </td><td> <strong>Status</strong> </td><td> <strong>Maintained by/within</strong> </td><td> <strong>Releases</strong> </td><td> <strong>SCM</strong> 
 </td></tr>
 
-<tr><td>LibreOffice/td><td>as extension</td><td>stable</td><td>Voikko project</td>
+<tr><td>LibreOffice</td><td>as extension</td><td>stable</td><td>Voikko project</td>
 <td><a href="http://voikko.sourceforge.net">http://voikko.sourceforge.net</a></td><td><a href="https://github.com/voikko/libreoffice-voikko">GIT</a></td></tr>
 
 <tr><td>Firefox, Iceweasel</td><td>as extension</td><td>stable</td><td>Voikko project</td><td><a href="http://voikko.sourceforge.net">http://voikko.sourceforge.net</a></td><td><a href="https://github.com/voikko/mozvoikko">GIT</a></td></tr>
