@@ -33,4 +33,6 @@ Bugs and feature requests should be reported as issues in GitHub. All linguistic
 
 <tr><td>Subtitle Edit</td><td>built in</td><td>stable (separate download for Finnish)</td><td>Nikolaj Olsson</td><td><a href="http://www.nikse.dk/SubtitleEdit/">http://www.nikse.dk/SubtitleEdit</a> </td><td><a href="http://code.google.com/p/subtitleedit/source/browse/trunk/">browse SVN</a></td></tr>
 
+<tr><td>PostgreSQL</td><td>extension</td><td>unknown</td><td>Houston Inc.</td><td><a href="https://github.com/Houston-Inc/dict_voikko">https://github.com/Houston-Inc/dict_voikko</a> </td><td><a href="https://github.com/Houston-Inc/dict_voikko">GIT</a></td></tr>
+
 </td></tr></table>
