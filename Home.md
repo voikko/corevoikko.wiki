@@ -18,14 +18,15 @@ Bugs and feature requests should be reported as issues in GitHub. All linguistic
 <tr><td>Firefox, Iceweasel</td><td>as extension</td><td>stable</td><td>Voikko project</td><td><a href="http://voikko.puimula.org">releases</a>,
 <a href="https://github.com/voikko/mozvoikko">GIT</a></td></tr>
 
-<tr><td> applications using Enchant spell checking library or Enchant Ispell emulation </td><td> built in </td><td> stable (Ispell emulation is incomplete) </td><td> Enchant project </td><td> <a class="ext-link" href="http://www.abisource.com/projects/enchant/"><span class="icon">releases</a>,
-<a class="ext-link" href="http://www.abisource.com/viewvc/enchant/trunk/">browse SVN</a></td></tr><tr><td> applications using OS X spell service </td><td> spell service implementation </td><td> stable </td><td> Marko Wallin </td><td> <a class="ext-link" href="http://verteksi.net/lab/osxspell/"><span class="icon">http://verteksi.net/lab/osxspell/</span></a> </td><td> <a class="ext-link" href="http://verteksi.net/git/osxspell/"><span class="icon">GIT</span></a> 
+<tr><td> applications using Enchant spell checking library or Enchant Ispell emulation </td><td> built in </td><td> stable (Ispell emulation is incomplete) </td><td> Enchant project </td><td> <a class="ext-link" href="http://www.abisource.com/projects/enchant/"><span class="icon">releases,</a><br />
+<a class="ext-link" href="http://www.abisource.com/viewvc/enchant/trunk/">browse SVN</a></td></tr><tr><td> applications using OS X spell service </td><td> spell service implementation </td><td> stable </td><td> Marko Wallin </td><td> <a class="ext-link" href="http://verteksi.net/lab/osxspell/">releases</a>,
+<a class="ext-link" href="http://verteksi.net/git/osxspell/">GIT</a></td></tr>
 
-</td></tr>
+<tr><td>applications using Ispell</td><td>wrapper (tmispell)</td><td>unmaintained, use Enchant instead </td><td>Voikko project</td><td><a href="http://voikko.puimula.org">releases</a>, <a href="https://github.com/voikko/tmispell">GIT</a></td></tr>
 
-<tr><td>applications using Ispell</td><td>wrapper (tmispell)</td><td>unmaintained, use Enchant instead </td><td>Voikko project</td><td><a href="http://voikko.puimula.org">http://voikko.puimula.org</a> </td><td><a href="https://github.com/voikko/tmispell">GIT</a></td></tr>
-
-<tr><td> <a class="ext-link" href="http://lucene.apache.org/solr/"><span class="icon">Apache Solr search platform</span></a> </td><td> as plugin </td><td>stable</td><td> The National Library of Finland </td><td> <a class="ext-link" href="https://github.com/KDK-Alli/SolrPlugins/wiki/Voikko-plugin"><span class="icon">Instructions</span></a> </td><td> <a class="ext-link" href="https://github.com/KDK-Alli/SolrPlugins"><span class="icon">GIT</span></a>, <a class="ext-link" href="https://github.com/KDK-Alli/NDL-VuFind-Solr/blob/master/vufind/biblio/conf/schema.xml"><span class="icon">config</span></a>, <a class="ext-link" href="https://github.com/KDK-Alli/NDL-VuFind-Solr"><span class="icon">Full Solr example</span></a> </td>
+<tr><td> <a class="ext-link" href="http://lucene.apache.org/solr/"><span class="icon">Apache Solr search platform</span></a> </td><td> as plugin </td><td>stable</td><td> The National Library of Finland </td><td> <a class="ext-link" href="https://github.com/KDK-Alli/SolrPlugins/wiki/Voikko-plugin"><span class="icon">instructions</span></a>,<br />
+<a class="ext-link" href="https://github.com/KDK-Alli/SolrPlugins"><span class="icon">GIT</span></a>, <a class="ext-link" href="https://github.com/KDK-Alli/NDL-VuFind-Solr/blob/master/vufind/biblio/conf/schema.xml"><span class="icon">config</span></a>,<br />
+<a class="ext-link" href="https://github.com/KDK-Alli/NDL-VuFind-Solr"><span class="icon">Full Solr example</span></a> </td>
 
 <tr><td> <a class="ext-link" href="http://www.elasticsearch.org/">Elasticsearch</a> </td><td> as plugin </td><td> in testing </td><td> Evident Solutions </td><td>
 <a class="ext-link" href="https://bitbucket.org/evidentsolutions/elasticsearch-analysis-voikko"><span class="icon">Instructions</span></a> </td><td> <a class="ext-link" href="https://bitbucket.org/evidentsolutions/elasticsearch-analysis-voikko/src"><span class="icon">GIT</span></a> </td></tr>
