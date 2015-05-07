@@ -2,7 +2,7 @@
 
 ### Header
 
-The file format has two variants, little endian and big endian.
+The file format has four variants: unweighted and weighted transducers with little endian and big endian byte order.
 
  * The little endian file starts with the following 8 byte sequence (magic number):
 ``
@@ -13,8 +13,9 @@ The file format has two variants, little endian and big endian.
 ``
 00 01 3A 6E  00 03 51 FA
 ``
+ * The byte after the magic number specifies whether the transducer is unweighted (0x00) or weighted (0x01).
 
- * After the magic number there are 8 bytes of zero padding. These are reserved for identifying the features of future format extensions and must be zeros in this version.
+ * The following 7 bytes must be zeros. These are reserved for identifying the features of future format extensions.
 
 ### Symbol list
 
