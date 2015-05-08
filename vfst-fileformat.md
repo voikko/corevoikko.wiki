@@ -22,7 +22,7 @@ The file format has four variants: unweighted and weighted transducers with litt
  * After header there is a 16 bit unsigned integer specifying the number of symbols (including the epsilon symbol) in the transducer.
  * This is followed by a list of null terminated UTF-8 strings containing the string representations of each symbol. The order of symbols in this lists
    specifies the integer that is used to label the symbol in the rest of the transducer.
- * After last symbol file is padded with zeros up to a complete 8 byte boundary.
+ * After last symbol file is padded with zeros up to a complete 8 byte boundary (16 byte boundary for weighted transducers).
 
 Symbols are sorted so that epsilon symbol (0) is followed by flag diacritics, then normal characters (single Unicode codepoints) and finally multichar
 tags. String representation of flag diacritics must be in format **@...@** and multichar tags must be in format **[...]**. Tags are not allowed
