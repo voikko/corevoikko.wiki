@@ -31,7 +31,9 @@ such as spaces).
 
 ### Transition list
 
-VFST format has no explicit representation for states. The transducer is built from two kinds of data cells. All of the cells consume 8 bytes of space.
+VFST format has no explicit representation for states. The transducer is built from two kinds of data cells. All of the cells consume 8 bytes of space (16 bytes for weighted transducers).
+
+#### Unweighted cell types
 
  * Transition cell:
    * symIn: Input symbol, 2 bytes. 0xFFFF is reserved for signaling final state.
@@ -42,6 +44,20 @@ VFST format has no explicit representation for states. The transducer is built f
  * Overflow cell:
    * moreTransitions: Number of additional outgoing transitions from this state, 4 bytes.
    * 4 bytes of padding (reserved for future use)
+
+#### Weighed cell types
+
+ * Transition cell:
+   * symIn: Input symbol, 4 bytes. 0xFFFFFFFF is reserved for signaling final state.
+   * symOut: Output symbol, 4 bytes. 0xFFFFFFFF is reserved for future use.
+   * targetState: Cell offset of target state, 4 bytes
+   * weight: Transition weight, 2 bytes
+   * moreTransitions: Number of additional outgoing transitions from this state, 1 byte.
+   * 1 byte reserved for future use.
+
+ * Overflow cell:
+   * moreTransitions: Number of additional outgoing transitions from this state, 4 bytes.
+   * 12 bytes of padding (reserved for future use)
 
 The first cell in transition list is a Transition cell. It is the "state head" of the initial state in the transducer. In the normal case state head
 is not much different from other Transition cells. symIn and symOut contain the codes for input and output symbol for a transition leaving the state.
