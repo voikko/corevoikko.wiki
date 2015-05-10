@@ -61,7 +61,7 @@ VFST format has no explicit representation for states. The transducer is built f
 
 The first cell in transition list is a Transition cell. It is the "state head" of the initial state in the transducer. In the normal case state head
 is not much different from other Transition cells. symIn and symOut contain the codes for input and output symbol for a transition leaving the state.
-targetState points to the "state head" of transition target state (the actual address of transition target is calculated as **"state head of initial state" + targetState * 8**).
+targetState points to the "state head" of transition target state (the actual address of transition target is calculated as **"state head of initial state" + targetState * sizeof(Transition)**).
 
 In case there are more than one transition leaving from a state, moreTransitions contains the number (1-254) of such additional transitions. If there
 are more than 254 additional transitions needed (this is rare in practice) moreTransitions is set to 0xFF and the state head is immediately followed by an
@@ -70,8 +70,7 @@ Overflow cell from which the actual number of additional transitions can be read
 State head is then followed by the specified number of additional Transition cells (if any). Those will always have moreTransitions=0 (number of extra
 transitions was already given either in state head or in a Overflow cell following the state head).
 
-Final states are slightly different: in those the state head has symIn set to 0xFFFF and all outgoing transitions are left to following cells. Even then
-the state head specifies moreTransitions as usual.
+Final states are slightly different: in those the state head has symIn set to 0xFFFF (or 0xFFFFFFFF) and all outgoing transitions are left to following cells. Even then the state head specifies moreTransitions as usual. For weighted transducers the final weight of a final state is specified in the weight field of the state head.
 
 Transition lists for each state should be sorted according to input symbol number so that linear search from long transition lists during lookup can be
 avoided (this is not implemented yet). This also means that slightly different lookup algorithms are needed for morphological analysis and generation
