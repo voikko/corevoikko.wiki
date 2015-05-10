@@ -78,7 +78,7 @@ avoided (this is not implemented yet). This also means that slightly different l
 
 ### Implications
 
- * 3 bytes for target state address limits the number of Transition and Overflow cells to about 16 million leading to around 128 Mb upper limit
-   for the total transducer size.
+ * Unweighted format is compact but supports only relatively small transducers. 3 bytes for target state address limits the number of Transition and Overflow cells to about 16 million leading to around 128 MB upper limit for the total transducer size.
+ * Weighted transducers may contain over 4 billion transitions and the upper limit for transducer size is around 64 GB.
  * Non-final states without outgoing transitions are impossible to represent in this format. This won't be a problem if we require that transducers
    must be made co-accessible before feeding them to VFST compiler.
