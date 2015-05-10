@@ -31,9 +31,9 @@ such as spaces).
 
 ### Transition list
 
-VFST format has no explicit representation for states. The transducer is built from two kinds of data cells. All of the cells consume 8 bytes of space (16 bytes for weighted transducers).
+VFST format has no explicit representation for states. The transducer is built from two kinds of data cells.
 
-#### Unweighted cell types
+#### Unweighted cell types (8 bytes)
 
  * Transition cell:
    * symIn: Input symbol, 2 bytes. 0xFFFF is reserved for signaling final state.
@@ -45,7 +45,7 @@ VFST format has no explicit representation for states. The transducer is built f
    * moreTransitions: Number of additional outgoing transitions from this state, 4 bytes.
    * 4 bytes of padding (reserved for future use)
 
-#### Weighed cell types
+#### Weighed cell types (16 bytes)
 
  * Transition cell:
    * symIn: Input symbol, 4 bytes. 0xFFFFFFFF is reserved for signaling final state.
