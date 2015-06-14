@@ -51,7 +51,7 @@ VFST format has no explicit representation for states. The transducer is built f
    * symIn: Input symbol, 4 bytes. 0xFFFFFFFF is reserved for signaling final state.
    * symOut: Output symbol, 4 bytes. 0xFFFFFFFF is reserved for future use.
    * targetState: Cell offset of target state, 4 bytes
-   * weight: Transition weight, 2 bytes
+   * weight: Transition weight, 2 bytes (signed integer)
    * moreTransitions: Number of additional outgoing transitions from this state, 1 byte.
    * 1 byte reserved for future use.
 
