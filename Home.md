@@ -37,4 +37,5 @@ Bugs and feature requests should be reported as issues in GitHub. All linguistic
 
 <tr><td>PostgreSQL</td><td>extension</td><td>unknown</td><td>Houston Inc.</td><td><a href="https://github.com/Houston-Inc/dict_voikko">GIT</a></td></tr>
 
-</td></tr></table>
+<tr><td>KDE</td><td>built in</td><td>stable</td><td>KDE developers</td><td><a href="https://quickgit.kde.org/?p=sonnet.git&a=tree&f=src%2Fplugins%2Fvoikko">GIT</a></td></tr>
+</table>
