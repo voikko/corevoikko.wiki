@@ -62,7 +62,7 @@ This has been tested with cross compiler but would presumably work with MinGW on
 
 ### Build with MSVC
 
-Libvoikko comes with MSVC project files that can be used to build the library and test tools with Microsoft Visual C++ compiler. MSVC 2005 Express edition has been tested to work but there are hopefully no problems with using later versions. <strong>Please note that the MSVC build system is a secondary build system and may not be up to date with the latest changes in the source code, not even in released builds.</strong>
+Libvoikko comes with MSVC project files that can be used to build the library and test tools with Microsoft Visual C++ compiler. MSVC 2013 Express edition has been tested to work but there are hopefully no problems with using later versions. <strong>Please note that the MSVC build system is a secondary build system and may not be up to date with the latest changes in the source code, not even in released builds.</strong>
 
 One file (src/autocorrect/data.hpp) needs to be generated with a Python script before actually starting the build process. The MSVC build system does not do that automatically. Install Python and run
 
