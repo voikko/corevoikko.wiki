@@ -73,8 +73,8 @@ to take care of that. Now you can build libvoikko as you would build any MSVC pr
 If you redistribute the binaries you should make sure that the MSVC runtime libraries are present on the target system. It is important that exactly right version of the libraries is available. The Express editions do not allow you to ship the redistributable with the program. Your may need to ask the user to download the library directly from Microsoft. You should switch to release configuration before building binaries for end users (on the toolbar: Solution Configurations dropdown) since debug binaries will not work without debug runtime.
 
 
-## Suomi-malaga
+## Voikko-fi
 
-Install Python, Malaga, GNU Make, sed and cat. Once those are in the PATH you should be able to build Suomi-malaga by running **make**.
+Install Python 3, Foma, GNU Make, sed, sort and cat. Once those are in the PATH you should be able to build voikko-fi by running **make vvfst**.
 
-Finding, building and installing the required tools can take some time. If you have access to a Linux system consider building Suomi-malaga there. Binaries built on any little endian Linux system (any x86, either 32 or 64 bit, will do) are exactly same as those build on Windows and build dependencies are far easier to install on Linux.
+Finding, building and installing the required tools can take some time. If you have access to a Linux system consider building Suomi-malaga there. Binaries built there are exactly same as those build on Windows and build dependencies are far easier to install on Linux.
