@@ -4,18 +4,17 @@ Libvoikko has support for several versioned dictionary formats and backends:
 
 ## Supported backends
 
- * Malaga (enabled by default, can be disabled)
+ * Version 5 VFST based dictionary format for Finnish language (enabled by default)
+ * Version 3 HFST based spelling dictionary format for multiple languages (enabled by default)
+   * Supports ZHFST speller archives.
+ * Version 2 Malaga based dictionary format for Finnish language (deprecated, disabled by default)
 
 ## Prospective backends
 
- * HFST (experimental)
-   * Supports ZHFST speller archives.
-   * BLOCKER: writes to temporary files, should just use streams when reading the zip archive.
-   * Otherwise ready for stable release once we have a stable dictionary for some language (sme appears to be quite good already)
+ * Language independed VFST speller format
  * Lttoolbox / Apertium (experimental)
    * BLOCKER: Namespace pollution (generic class names in default namespace)
- * VFST (experimental)
-   * Successor for Malaga backend, expected to be usable by Q4/2013.
+ * Version 4: HFST + VISLCG3 language independent format for spelling and grammar checkers.
 
 ## Old backends and formats
 
