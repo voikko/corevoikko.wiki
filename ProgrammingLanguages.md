@@ -10,7 +10,7 @@ and link against the libvoikko library (**-lvoikko** or similar). The header fil
 
 ### Python
 
-Libvoikko comes with a Python module that supports all the functionality of the library. The interface is object oriented and easier to use than the corresponding C interface. The module uses the native libvoikko library through ctypes module which is part of Python 2.5 and later. To use the module with Python 3 convert it with the **2to3** tool that comes with the Python distribution.
+Libvoikko comes with a Python module that supports all the functionality of the library. The interface is object oriented and easier to use than the corresponding C interface. The module uses the native libvoikko library through ctypes module. The module is compatible with Python 2.7 and later, including Python 3.
 
 ### Java
 
@@ -18,7 +18,7 @@ Libvoikko can be accessed from Java. The interface is object oriented and very s
 
 ### C# and other .NET languages
 
-Libvoikko (currently only SVN trunk) contains an object oriented wrapper interface written in C# that can be compiled into a .NET assembly. It is (again) very similar to Python and Java interfaces mentioned above. For more information see [cs/install](cs-install).
+Libvoikko contains an object oriented wrapper interface written in C# that can be compiled into a .NET assembly. It is (again) very similar to Python and Java interfaces mentioned above. For more information see [cs/install](cs-install).
 
 ### Common Lisp
 
