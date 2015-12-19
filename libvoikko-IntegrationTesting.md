@@ -2,14 +2,14 @@
 
 During the early days of developing libvoikko and its Finnish Malaga based morphology (Suomi-malaga)
 it was decided that most of the automated testing of the system should happen at
-integration level. This was because it was (and still is) expected that the Malaga
-backend would some day be replaced with something else. We wanted to be able to
+integration level. This was because it was expected that the Malaga
+backend would some day be replaced with something else (this has now in fact happened). We wanted to be able to
 use our test suite with the new backend without any modifications.
 
-All of the compulsory pre-commit tests that every developer of libvoikko and Suomi-malaga
+All of the compulsory pre-commit tests that every developer of libvoikko and voikko-fi
 are required to run are driven by Python script <a href="https://github.com/voikko/corevoikko/blob/master/tools/bin/voikkotest">voikkotest</a>.
 The script should be run whenever any change is made that may affect the functionality
-of libvoikko/malaga/Suomi-malaga combination.
+of libvoikko/voikko-fi combination.
 
 ### Setting up the test environment
 
@@ -21,7 +21,7 @@ tools if you try this on OS X or Windows.
     * C++ compiler (GCC and MSVC should both work)
       * With GCC you will also need autoconf, automake and pkg-config
     * Python
-    * <a href="http://home.arcor.de/bjoern-beutel/malaga/">Malaga</a> development tools (libraries and headers are not needed)
+    * Foma (and Malaga if you want to test the old dictionary format)
     * GNU Make
     * Git (the official command line client and TODO some Windows client should both work)
  1. Do a Git clone of the core project sources. If you want to minimize the need for
@@ -30,20 +30,20 @@ tools if you try this on OS X or Windows.
  1. Compile libvoikko with desired backends. Currently tests exist for Malaga and VFST backends.
  1. If you used the autotools build system you should run **make check** to see if the internal
     test suite passes. For now this does not include many tests, most would need some external data such
-    as Malaga morphologies to work. This is being worked on by improving the test automation.
+    as dictionaries to work. This is being worked on by improving the test automation.
  1. Install libvoikko. In these instructions we assume that it is installed in a location
     such that the system library loader finds the shared libraries and executable binaries are
     in $PATH.
     Other private locations are possible but you will need to do some additional configuration.
- 1. (Only needed for slow mode testing) Configure libvoikko to look for the default morphology from **$CORE/suomimalaga/voikko**.
+ 1. (Only needed for slow mode testing) Configure libvoikko to look for the default morphology from **$CORE/voikko-fi/vvfst**.
     On Linux and OS X you can do this by issuing the following commands on the command prompt:
     ``
     mkdir -p ~/.voikko/2
-    ln -s $CORE/suomimalaga/voikko ~/.voikko/2/mor-standard
+    ln -s $CORE/voikko-fi/vvfst ~/.voikko/2/mor-standard
     ``
-    On Windows you can use system registry to set the dictionary path and install Suomi-malaga
+    On Windows you can use system registry to set the dictionary path and install voikko-fi
     binary morphology under that directory in subdirectory **2/mor-standard**. See the READMEs from
-    **$CORE/libvoikko** and **$CORE/suomimalaga** for more information.
+    **$CORE/libvoikko** and **$CORE/voikko-fi** for more information.
  1. Add **$CORE/tools/bin** to your $PATH, at least in the shell you use for development.
  1. Add **$CORE/tools/pylib** and **$CORE/libvoikko/python** to your $PYTHONPATH, at least
     in the shell you use for development.
@@ -111,12 +111,12 @@ see files under **$CORE/tests**.
 
 #### voikkotest in slow mode
 
-Slow mode is currently only available for testing Malaga/Finnish. There are three commands involved in operating voikkotest in slow mode:
+Slow mode is currently only available for testing the default Finnish dictionary. There are three commands involved in operating voikkotest in slow mode:
 
  * **voikkotest --base** will generate and store the baseline list of known good words
    from the full list in **wordlist.txt.gz**. You should run this after you have managed
    to get the tests pass in fast mode and have not yet made any changes to source code.
- * **voikkotest --current** will do a full rebuild of Suomi-malaga binaries, run the
+ * **voikkotest --current** will do a full rebuild of voikko-fi binaries, run the
    basic test suite, use the current code to generate a new list of good words from
    **wordlist.txt.gz** and finally tell whether the list of good words has changed after
    the last time when **voikkotest --base** was run. You should run this after you have
