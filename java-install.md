@@ -8,21 +8,21 @@ You need to have the native libvoikko library available in a place where the OS 
 On Linux installation through the package manager will work (on Ubuntu 10.10 installing Finnish language support is enough). On Windows you should
 place the library in one of the directories within the PATH environment variable.
 
-Dictionaries (Suomi-malaga or experimental HFST or VFST stuff) should be installed just as with any other application that uses Voikko.
+Dictionaries (voikko-fi or any zhfst speller) should be installed just as with any other application that uses Voikko.
 
 Shipping the native library and dictionaries within one jar package is possible but requires some development effort. The main problem is that these files cannot be
 used directly from the jar package, they need to be extracted from it before use. JNA already does that for the libraries if it cannot find them using other means
 but similar trick would need to be developed for dictionaries.
 
-### From SVN or source package using Eclipse and Maven
+### From Git or source package using Eclipse and Maven
 
- * Install Eclipse and M2Eclipse and Subclipse plug-ins. You don't strictly need any of these but they are very useful and highly recommended.
- * From SVN:
-   * Within Eclipse select File - New - Project and **Checkout projects from SVN**.
-   * Follow the wizard to check out https://voikko.svn.sourceforge.net/svnroot/voikko/trunk/libvoikko/java . The wizard should suggest libvoikko as the project name, accept that.
+ * Install Eclipse.
+ * From Git:
+   * Within Eclipse select File - New - Project and **Checkout projects from Git**.
+   * Follow the wizard to check out https://github.com/voikko/corevoikko and find the project under libvoikko/java . The wizard should suggest libvoikko as the project name, accept that.
  * From source package:
    * Import the project under subdirectory **java**.
- * Libvoikko depends on JNA libraries for its operation. M2Eclipse will use Maven to download and install such dependencies automatically. Check that you don't have any compilation errors in the project.
+ * Libvoikko depends on JNA libraries for its operation. Eclipse will use Maven to download and install such dependencies automatically. Check that you don't have any compilation errors in the project.
  * Open your own development project or create one through File - New - Project.
  * Edit your project's Java build path and add libvoikko as a required project to the build path.
 
@@ -31,7 +31,7 @@ for more info and a simple example.
 
 ### Without Maven
 
-If you do not want to use Maven or SVN you can download
+If you do not want to use Maven or Git you can download
  * binary and source jars and documentation for libvoikko from http://www.puimula.org/htp/testing/voikko-sdk/java/
  * binary and source jars and documentation for JNA from https://jna.dev.java.net/
  * standard libvoikko source package, version 3.2 or later.
