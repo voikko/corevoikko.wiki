@@ -1,4 +1,6 @@
-Finnish is currently the only language supported by libvoikko. Experimental support for other languages is planned to be gradually improved. Some support already exists as of version 2.3.
+Voikko supports spell checking, hyphenation, grammar checking and morphological analysis for Finnish. Spell checking is supported also for other languages using zhfst spelling dictionaries.
+
+Libvoikko has support for several versioned dictionary formats and backends:
 
 ## Supported backends
 
@@ -14,6 +16,15 @@ Finnish is currently the only language supported by libvoikko. Experimental supp
    * BLOCKER: Namespace pollution (generic class names in default namespace)
  * VFST (experimental)
    * Successor for Malaga backend, expected to be usable by Q4/2013.
+
+## Old backends and formats
+
+ * "version 0" or the unversioned format was used by libvoikko 1.0 and 1.1 for Finnish dictionaries. It is
+   not supported in later versions.
+ * version 1 was the first versioned Malaga based dictionary format for Finnish language. It was supported
+   in libvoikko versions 1.2 - 2.1.
+ * version 2 was the second Malaga based dictionary format for Finnish language. It has been supported in
+   libvoikko since version 2.2 but it was deprecated in favor of version 5 VFST dictionaries in libvoikko 4.0.
 
 ## Available morphologies
 
