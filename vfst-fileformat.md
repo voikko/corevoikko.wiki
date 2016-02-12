@@ -72,9 +72,14 @@ transitions was already given either in state head or in a Overflow cell followi
 
 Final states are slightly different: in those the state head has symIn set to 0xFFFF (or 0xFFFFFFFF) and all outgoing transitions are left to following cells. Even then the state head specifies moreTransitions as usual. For weighted transducers the final weight of a final state is specified in the weight field of the state head.
 
-Transition lists for each state should be sorted according to input symbol number so that linear search from long transition lists during lookup can be
-avoided (this is not implemented yet). This also means that slightly different lookup algorithms are needed for morphological analysis and generation
-(generation algorithm has not yet been implemented).
+#### Order of transitions in transition lists
+As of voikkovfstc version 4.0.2 the following rules are used to sort the transitions according to input symbol:
+ 1) Pure epsilon transitions
+ 2) Transition signaling the final state
+ 3) Other symbols sorted according to their ordinal number
+Because this ordering was not implemented in the first stable releases of voikkovfstc the library does not rely on it for the unweighted transducers. For weighted transducers the order is used to avoid linear lookup (the same will be done for unweighted transducers at the next incompatible format version bump).
+
+Since the sorting can only work in one direction slightly different lookup algorithms are needed for morphological analysis and generation (generation algorithm has not yet been implemented).
 
 ### Implications
 
