@@ -29,7 +29,7 @@ Bugs and feature requests should be reported as issues in GitHub. All linguistic
 <a class="ext-link" href="https://github.com/KDK-Alli/NDL-VuFind-Solr"><span class="icon">Full Solr example</span></a> </td>
 
 <tr><td> <a class="ext-link" href="http://www.elasticsearch.org/">Elasticsearch</a> </td><td> as plugin </td><td> in testing </td><td> Evident Solutions </td><td>
-<a class="ext-link" href="https://bitbucket.org/evidentsolutions/elasticsearch-analysis-voikko"><span class="icon">instructions</span></a>, <a class="ext-link" href="https://bitbucket.org/evidentsolutions/elasticsearch-analysis-voikko/src"><span class="icon">GIT</span></a> </td></tr>
+<a class="ext-link" href="https://github.com/EvidentSolutions/elasticsearch-analysis-voikko"><span class="icon">instructions and GIT</span></a></td></tr>
 
 <tr><td>applications for Android</td><td>spell service implementation</td><td>in testing</td><td>Harri Pitkänen</td><td><a href="https://github.com/voikko/droidvoikko/wiki">releases</a>, <a href="https://github.com/voikko/droidvoikko">GIT</a></td></tr>
 
