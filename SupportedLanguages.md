@@ -4,8 +4,8 @@ Libvoikko has support for several versioned dictionary formats and backends:
 
 ## Supported backends
 
- * **Version 5** VFST based dictionary format for Finnish language (enabled by default)
- * **Version 3** HFST based spelling dictionary format for multiple languages (enabled by default)
+ * **Version 5** VFST based dictionary format for Finnish language (available in libvoikko 4.0 and later, enabled by default)
+ * **Version 3** HFST based spelling dictionary format for multiple languages (available in libvoikko 3.6 and later, enabled by default in libvoikko 4.0 and later)
    * Supports ZHFST speller archives.
 
 ## Prospective backends
