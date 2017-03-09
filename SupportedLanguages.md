@@ -7,7 +7,6 @@ Libvoikko has support for several versioned dictionary formats and backends:
  * **Version 5** VFST based dictionary format for Finnish language (enabled by default)
  * **Version 3** HFST based spelling dictionary format for multiple languages (enabled by default)
    * Supports ZHFST speller archives.
- * **Version 2** Malaga based dictionary format for Finnish language (deprecated, disabled by default)
 
 ## Prospective backends
 
@@ -22,12 +21,12 @@ Libvoikko has support for several versioned dictionary formats and backends:
    not supported in later versions.
  * **Version 1** was the first versioned Malaga based dictionary format for Finnish language. It was supported
    in libvoikko versions 1.2 - 2.1.
- * **Version 2** was the second Malaga based dictionary format for Finnish language. It has been supported in
-   libvoikko since version 2.2 but it was deprecated in favor of version 5 VFST dictionaries in libvoikko 4.0.
+ * **Version 2** was the second Malaga based dictionary format for Finnish language. It was supported in
+   libvoikko versions 2.2 - 4.1.x. This format was superseded by format 5.
 
 ## Available morphologies
 
- * Finnish (Malaga and VFST): voikko-fi
+ * Finnish (VFST): voikko-fi
  * Finnish (HFST): Omorfi
  * North Sámi and Lule Sámi (HFST): https://victorio.uit.no/langtech/trunk/gt
  * Icelandic (Lttoolbox)
