@@ -16,6 +16,10 @@ Libvoikko comes with a Python module that supports all the functionality of the 
 
 Libvoikko can be accessed from Java. The interface is object oriented and very similar to our Python interface. For more information and API documentation see [java/install](java-install).
 
+### JavaScript
+
+Libvoikko can be compiled into pure JavaScript using Emscripten. It also comes with wrapper API that makes it possible to access the library just as you would do in Java or Python. The API is not yet finalised and pre-compiled packages are still missing. Meanwhile you can look at https://www.puimula.org/htp/testing/js-libvoikko/js-libvoikko-demo.html for a sample and adapt it to your needs.
+
 ### C# and other .NET languages
 
 Libvoikko contains an object oriented wrapper interface written in C# that can be compiled into a .NET assembly. It is (again) very similar to Python and Java interfaces mentioned above. For more information see [cs/install](cs-install).
