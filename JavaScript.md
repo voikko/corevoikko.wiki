@@ -17,3 +17,22 @@ wget https://www.puimula.org/htp/testing/voikko-snapshot-v5/dict.zip
 unzip dict.zip
 rm dict.zip
 </pre>
+
+## Select how you want to load the dictionaries
+
+You need to select one of the three options below to build the library.
+
+Preload mode is efficient in web environment but it cannot be used with Node:
+<pre>
+js/build.sh preload
+</pre>
+
+Embed mode works with Node but is slow to load in web environment:
+<pre>
+js/build.sh embed
+</pre>
+
+You can also choose not to load any dictionaries by default. Maybe you want to build the dictionaries separately or use the native file system directly (this is possible when you use Node). Consult Emscripten documentation on how you can load files to the virtual file system before the library is initialized:
+<pre>
+js/build.sh plain
+</pre>
