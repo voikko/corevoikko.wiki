@@ -36,3 +36,50 @@ You can also choose not to load any dictionaries by default. Maybe you want to b
 <pre>
 js/build.sh plain
 </pre>
+
+## Testing the library and dictionary with Node
+
+<pre>
+$ node
+> const Libvoikko = require('./js/libvoikko.js')()
+> let v = Libvoikko.init("fi")
+> v.analyze("alusta")
+[ { BASEFORM: 'alustaa',
+    CLASS: 'teonsana',
+    FSTOUTPUT: '[Lt][Xp]alustaa[X]alusta[Tk][Ap][P2][Ny][Eb]',
+    MOOD: 'imperative',
+    NEGATIVE: 'both',
+    NUMBER: 'singular',
+    PERSON: '2',
+    STRUCTURE: '=pppppp',
+    TENSE: 'present_simple',
+    WORDBASES: '+alustaa(alustaa)' },
+  { BASEFORM: 'alku',
+    CLASS: 'nimisana',
+    FSTOUTPUT: '[Ln][Xp]alku[X]alu[Sela][Ny]sta',
+    NUMBER: 'singular',
+    SIJAMUOTO: 'sisaeronto',
+    STRUCTURE: '=pppppp',
+    WORDBASES: '+alku(alku)' },
+  { BASEFORM: 'alus',
+    CLASS: 'nimisana',
+    FSTOUTPUT: '[Ln][Xp]alus[X]alu[Sp][Ny]sta',
+    NUMBER: 'singular',
+    SIJAMUOTO: 'osanto',
+    STRUCTURE: '=pppppp',
+    WORDBASES: '+alus(alus)' },
+  { BASEFORM: 'alunen',
+    CLASS: 'nimisana',
+    FSTOUTPUT: '[Ln][Xp]alunen[X]alu[Sp][Ny]sta',
+    NUMBER: 'singular',
+    SIJAMUOTO: 'osanto',
+    STRUCTURE: '=pppppp',
+    WORDBASES: '+alunen(alunen)' },
+  { BASEFORM: 'alusta',
+    CLASS: 'nimisana',
+    FSTOUTPUT: '[Ln][Xp]alusta[X]alust[Sn][Ny]a',
+    NUMBER: 'singular',
+    SIJAMUOTO: 'nimento',
+    STRUCTURE: '=pppppp',
+    WORDBASES: '+alusta(alusta)' } ]
+</pre>
