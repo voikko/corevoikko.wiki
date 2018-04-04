@@ -33,7 +33,7 @@ Bugs and feature requests should be reported as issues in GitHub. All linguistic
 
 <tr><td>applications for Android</td><td>spell service implementation</td><td>in testing</td><td>Harri Pitkänen</td><td><a href="https://github.com/voikko/droidvoikko/wiki">releases</a>, <a href="https://github.com/voikko/droidvoikko">GIT</a></td></tr>
 
-<tr><td>Subtitle Edit</td><td>built in</td><td>stable (separate download for Finnish)</td><td>Nikolaj Olsson</td><td><a href="http://www.nikse.dk/SubtitleEdit/">releases</a>, <br /><a href="http://code.google.com/p/subtitleedit/source/browse/trunk/">browse SVN</a></td></tr>
+<tr><td>Subtitle Edit</td><td>built in</td><td>stable (separate download for Finnish)</td><td>Nikolaj Olsson</td><td><a href="http://www.nikse.dk/SubtitleEdit/">releases</a>, <br /><a href="https://github.com/SubtitleEdit/subtitleedit">GIT</a></td></tr>
 
 <tr><td>PostgreSQL</td><td>extension</td><td>unknown</td><td>Houston Inc.</td><td><a href="https://github.com/Houston-Inc/dict_voikko">GIT</a></td></tr>
 
