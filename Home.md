@@ -18,8 +18,10 @@ Bugs and feature requests should be reported as issues in GitHub. All linguistic
 <tr><td>Firefox, Iceweasel</td><td>as extension</td><td>stable</td><td>Voikko project</td><td><a href="http://voikko.puimula.org">releases</a>,
 <a href="https://github.com/voikko/mozvoikko">GIT</a></td></tr>
 
-<tr><td> applications using Enchant spell checking library or Enchant Ispell emulation </td><td> built in </td><td> stable (Ispell emulation is incomplete) </td><td> Enchant project </td><td> <a class="ext-link" href="http://www.abisource.com/projects/enchant/"><span class="icon">releases,</a><br />
-<a class="ext-link" href="http://www.abisource.com/viewvc/enchant/trunk/">browse SVN</a></td></tr><tr><td> applications using OS X spell service </td><td> spell service implementation </td><td> stable </td><td> Marko Wallin </td><td> <a class="ext-link" href="http://verteksi.net/lab/osxspell/">releases</a>,
+<tr><td> applications using Enchant spell checking library or Enchant Ispell emulation </td><td> built in </td><td> stable (Ispell emulation is incomplete) </td><td> Enchant project </td><td> <a class="ext-link" href="https://abiword.github.io/enchant/"><span class="icon">releases,</a><br />
+<a class="ext-link" href="https://github.com/AbiWord/enchant">GIT</a></td></tr>
+
+<tr><td> applications using OS X spell service </td><td> spell service implementation </td><td> stable </td><td> Marko Wallin </td><td> <a class="ext-link" href="http://verteksi.net/lab/osxspell/">releases</a>,
 <a class="ext-link" href="https://github.com/walokra/osxspell">GIT</a></td></tr>
 
 <tr><td>applications using Ispell</td><td>wrapper (tmispell)</td><td>unmaintained, use Enchant instead </td><td>Voikko project</td><td><a href="http://voikko.puimula.org">releases</a>, <a href="https://github.com/voikko/tmispell">GIT</a></td></tr>
