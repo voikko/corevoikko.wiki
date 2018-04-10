@@ -1,5 +1,8 @@
 # Building libvoikko and voikko-fi for use in JavaScript applications
 
+Libvoikko can be compiled into pure JavaScript and it runs in browser and Node environments quite nicely.
+See this [interactive demo](https://www.puimula.org/htp/testing/js-libvoikko/js-libvoikko-demo.html).
+
 Clone and configure to build the library that supports dictionary format 5 (Finnish VFST).
 <pre>
 git clone https://github.com/voikko/corevoikko
