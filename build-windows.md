@@ -26,6 +26,7 @@ If you redistribute the binaries you need to ship **libstdc++6.dll** and **libgc
 If you have a recent Linux distribution installed this could be by far the easiest way to build libvoikko. At least on Debian you can just
 
  * ``apt-get install mingw-w64``
+ * If you are building from Git ``./autogen.sh``
  * ``CXXFLAGS=-Wno-long-long ac_cv_func_malloc_0_nonnull=yes ac_cv_func_realloc_0_nonnull=yes ./configure --host=i686-w64-mingw32``
    * This will build for 32 bit Windows. To build for 64 bit Windows use ``--host=x86_64-w64-mingw32``
    * You may want to specify the default fallback directory for dictionary lookup such as C:\voikko. This can be done with ``--with-dictionary-path=C:\\\\voikko``
