@@ -28,6 +28,10 @@ Libvoikko contains an object oriented wrapper interface written in C# that can b
 
 The Common Lisp interface currently supports Libvoikko's spelling checker, spelling suggestions, hyphenation and word analysis functions. It requires <a href="http://common-lisp.net/project/cffi/">The Common Foreign Function Interface (CFFI)</a>. See also <a href="http://lists.puimula.org/pipermail/voikko/2011-July/001582.html">this mailing list message from Teemu Likonen</a> (in Finnish).
 
+### Rust
+
+Rust bindings for libvoikko are available at https://github.com/ronjakoi/voikko-rs .
+
 ### PHP
 
 Complete functionality of libvoikko is not yet available from PHP. Spell checking functionality of libvoikko can be used by taking advantage of <a href="http://php.net/manual/en/book.enchant.php">Enchant module within core PHP packages</a>.
