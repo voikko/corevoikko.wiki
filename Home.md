@@ -15,7 +15,7 @@ Bugs and feature requests should be reported as issues in GitHub. All linguistic
 <td><a href="http://voikko.puimula.org">releases</a>,
 <a href="https://github.com/voikko/libreoffice-voikko">GIT</a></td></tr>
 
-<tr><td>Firefox, Iceweasel</td><td>as extension</td><td>stable</td><td>Voikko project</td><td><a href="http://voikko.puimula.org">releases</a>,
+<tr><td>Firefox, Iceweasel</td><td>as extension</td><td>not available for latest releases</td><td>Voikko project</td><td><a href="http://voikko.puimula.org">releases</a>,
 <a href="https://github.com/voikko/mozvoikko">GIT</a></td></tr>
 
 <tr><td> applications using Enchant spell checking library or Enchant Ispell emulation </td><td> built in </td><td> stable (Ispell emulation is incomplete) </td><td> Enchant project </td><td> <a class="ext-link" href="https://abiword.github.io/enchant/"><span class="icon">releases,</a><br />
