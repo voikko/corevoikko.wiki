@@ -61,21 +61,8 @@ This has been tested with cross compiler but would presumably work with MinGW on
 
  * Enter subdirectory **src** and paste the modified command back to terminal. Now the linking will be re-done to produce a self contained dll which can be found from **.libs/libvoikko-1.dll**
 
-### Build with MSVC
-
-Libvoikko comes with MSVC project files that can be used to build the library and test tools with Microsoft Visual C++ compiler. MSVC 2013 Express edition has been tested to work but there are hopefully no problems with using later versions. <strong>Please note that the MSVC build system is a secondary build system and may not be up to date with the latest changes in the source code, not even in released builds.</strong>
-
-One file (src/autocorrect/data.hpp) needs to be generated with a Python script before actually starting the build process. The MSVC build system does not do that automatically. Install Python and run
-
-    python src/autocorrect/triecompiler.py data/autocorrect/fi_FI.xml src/autocorrect/data.hpp
-
-to take care of that. Now you can build libvoikko as you would build any MSVC project. It is also possible to build the test tools (voikkospell etc.) but those do not work very well on Windows at the moment. In practice it is easier to use the Python module if you want to do quick testing on Windows.
-
-If you redistribute the binaries you should make sure that the MSVC runtime libraries are present on the target system. It is important that exactly right version of the libraries is available. The Express editions do not allow you to ship the redistributable with the program. Your may need to ask the user to download the library directly from Microsoft. You should switch to release configuration before building binaries for end users (on the toolbar: Solution Configurations dropdown) since debug binaries will not work without debug runtime.
-
-
 ## Voikko-fi
 
 Install Python 3, Foma, GNU Make, sed, sort and cat. Once those are in the PATH you should be able to build voikko-fi by running **make vvfst**.
 
-Finding, building and installing the required tools can take some time. If you have access to a Linux system consider building Suomi-malaga there. Binaries built there are exactly same as those build on Windows and build dependencies are far easier to install on Linux.
+Finding, building and installing the required tools can take some time. If you have access to a Linux system consider building voikko-fi there. Binaries built there are exactly same as those build on Windows and build dependencies are far easier to install on Linux.
