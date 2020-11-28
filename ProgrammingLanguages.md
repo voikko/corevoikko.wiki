@@ -40,6 +40,10 @@ Rust bindings for libvoikko are available at https://github.com/ronjakoi/voikko-
 
 Complete functionality of libvoikko is not yet available from PHP. Spell checking functionality of libvoikko can be used by taking advantage of <a href="http://php.net/manual/en/book.enchant.php">Enchant module within core PHP packages</a>.
 
+### Lua
+
+Lua bindings for libvoikko are available at https://github.com/ahomansikka/lualibvoikko .
+
 ### Shell scripts
 
 Libvoikko provides three executables, **voikkospell**, **voikkohyphenate** and **voikkogc** that allow you to access most of the functionality of the library from shell scripts. See the manual pages for more information.
