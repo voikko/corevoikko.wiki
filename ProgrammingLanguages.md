@@ -38,7 +38,7 @@ Rust bindings for libvoikko are available at https://github.com/ronjakoi/voikko-
 
 ### PHP
 
-Complete functionality of libvoikko is not yet available from PHP. Spell checking functionality of libvoikko can be used by taking advantage of <a href="http://php.net/manual/en/book.enchant.php">Enchant module within core PHP packages</a>.
+PHP bindings for libvoikko are available in [siiptuo/voikko](https://packagist.org/packages/siiptuo/voikko) from Packagist. Spell checking functionality of libvoikko can also be used by taking advantage of <a href="http://php.net/manual/en/book.enchant.php">Enchant module within core PHP packages</a>.
 
 ### Lua
 
