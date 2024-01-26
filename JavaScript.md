@@ -7,7 +7,7 @@ Clone and configure to build the library that supports dictionary format 5 (Finn
 <pre>
 git clone https://github.com/voikko/corevoikko
 cd corevoikko/libvoikko
-source ~/emscripten/emsdk_portable/emsdk_set_env.sh
+source ~/emscripten/emsdk/emsdk_env.sh
 ./autogen.sh
 js/configure.sh
 </pre>
