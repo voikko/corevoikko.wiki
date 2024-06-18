@@ -44,7 +44,7 @@ js/build.sh plain
 
 <pre>
 $ node
-> const Libvoikko = require('./js/libvoikko.js')()
+> const Libvoikko = await require('./js/libvoikko.js')()
 > let v = Libvoikko.init("fi")
 > v.analyze("alusta")
 [ { BASEFORM: 'alustaa',
